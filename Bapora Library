@@ -1,0 +1,7 @@
+echo "# maheshbhardwaj.github.io-bapora-library" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/baporia93/maheshbhardwaj.github.io-bapora-library.git
+git push -u origin main
